@@ -3,10 +3,32 @@
   "upload_type": "software",
   "description": "R script, saved results and CRAN download data that reproduce all the results of the paper 'R Packages for Optimal Stratified Sampling: A Comparative Review' (Ballin and Barcaroli, 2026), which reviews and compares the R packages stratification, SamplingStrata, stratifyR and stratbr. The script code.R rebuilds all the tables, figures and numbers of the paper from the saved results (mode 'saved'), or recomputes them with light settings ('quick') or with the settings of the paper ('full').",
   "creators": [
-    {"name": "Ballin, Marco", "affiliation": "Italian National Institute of Statistics (Istat)"},
-    {"name": "Barcaroli, Giulio", "affiliation": "Independent consultant"}
+    {
+      "name": "Ballin, Marco",
+      "affiliation": "Italian National Institute of Statistics (Istat)"
+    },
+    {
+      "name": "Barcaroli, Giulio",
+      "affiliation": "Independent consultant"
+    }
   ],
   "license": "GPL-3.0-or-later",
-  "keywords": ["stratified sampling", "optimal stratification", "R", "SamplingStrata", "stratification", "stratifyR", "stratbr"],
-  "version": "1.0"
+  "keywords": [
+    "stratified sampling",
+    "optimal stratification",
+    "R",
+    "SamplingStrata",
+    "stratification",
+    "stratifyR",
+    "stratbr"
+  ],
+  "version": "1.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/barcaroli/StratificationPackagesComparison",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
 }

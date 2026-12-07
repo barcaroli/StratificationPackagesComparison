@@ -10,8 +10,10 @@ authors:
     given-names: Giulio
     affiliation: "Independent consultant"
 license: GPL-3.0-or-later
+doi: "10.5281/zenodo.24943250"
+repository-code: "https://github.com/barcaroli/StratificationPackagesComparison"
 version: "1.0"
-date-released: "2026-12-04"
+date-released: "2026-12-07"
 keywords:
   - stratified sampling
   - optimal stratification

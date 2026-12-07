@@ -1,5 +1,7 @@
 # Replication materials for "R Packages for Optimal Stratified Sampling: A Comparative Review"
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943250.svg)](https://doi.org/10.5281/zenodo.24943250)
+
 Marco Ballin (Istat) and Giulio Barcaroli (independent consultant)
 
 This repository contains the code, the saved results and the data needed to
@@ -82,6 +84,12 @@ the R package cranlogs.
 
 ## How to cite
 
-Please cite the paper above and, for the replication materials, the archived
-version of this repository on Zenodo (DOI to be added after the first
-release; see `CITATION.cff`).
+Please cite the paper above and, for the replication materials, the version
+archived on Zenodo:
+
+> Ballin M., Barcaroli G. (2026). Replication materials for: R Packages for
+> Optimal Stratified Sampling: A Comparative Review (version 1.0) [Software].
+> Zenodo. https://doi.org/10.5281/zenodo.24943250
+
+The repository is also available at
+https://github.com/barcaroli/StratificationPackagesComparison.
