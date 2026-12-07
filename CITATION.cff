@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use these replication materials, please cite the paper and the archived materials."
+title: "Replication materials for: R Packages for Optimal Stratified Sampling: A Comparative Review"
+type: software
+authors:
+  - family-names: Ballin
+    given-names: Marco
+    affiliation: "Italian National Institute of Statistics (Istat)"
+  - family-names: Barcaroli
+    given-names: Giulio
+    affiliation: "Independent consultant"
+license: GPL-3.0-or-later
+version: "1.0"
+date-released: "2026-12-04"
+keywords:
+  - stratified sampling
+  - optimal stratification
+  - R
+  - SamplingStrata
+  - stratification
+  - stratifyR
+  - stratbr
+preferred-citation:
+  type: article
+  title: "R Packages for Optimal Stratified Sampling: A Comparative Review"
+  authors:
+    - family-names: Ballin
+      given-names: Marco
+    - family-names: Barcaroli
+      given-names: Giulio
+  year: 2026
+  notes: "arXiv preprint, identifier to be added"
