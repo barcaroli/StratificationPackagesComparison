@@ -8,8 +8,8 @@ This repository contains the code, the saved results and the data needed to
 reproduce all the results of the paper:
 
 > Ballin M., Barcaroli G. (2026). R Packages for Optimal Stratified Sampling:
-> A Comparative Review. arXiv preprint arXiv:XXXX.XXXXX (identifier to be
-> added).
+> A Comparative Review. arXiv preprint arXiv:2612.11531.
+> https://doi.org/10.48550/arXiv.2612.11531
 
 ## Contents
 

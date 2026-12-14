@@ -31,4 +31,8 @@ preferred-citation:
     - family-names: Barcaroli
       given-names: Giulio
   year: 2026
-  notes: "arXiv preprint, identifier to be added"
+  journal: "arXiv preprint"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2612.11531"
+  url: "https://arxiv.org/abs/2612.11531"
